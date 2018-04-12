@@ -1,4 +1,3 @@
-##Amaravathi: 
 
 [AP Inter 2nd Year Results 2018](https://manabadiaptsresults.com/ap-inter-2nd-year-results-2018/) will be out on 12th April 2018. Manabadi.com, Schools9.com, BIEAP is likely to be declared, Andhra Pradesh Inter Second Year Results 2018. Manabadi Inter 2nd Year Results 2018 will be released, on April 12th by the AP Inter Board. BIEAP intermediate board said in the statement Tuesday. AP Educational Minister, Ganta Srinivasarao will be released Inter second year results 2018. The results will be released at Hotel Shelton, Rajamundry, on 12th of this month.
 
